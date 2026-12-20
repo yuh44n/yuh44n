@@ -6,6 +6,7 @@
 
 📍 Marrakech, Morocco &nbsp;|&nbsp; Co-Founder & Competition Lead @ **0xESec Club (UPM)**
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-yuh44n.github.io-22C55E?style=flat-square&logo=githubpages&logoColor=white)](https://yuh44n.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yassine-ezzahraoui-670852382/)
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-Cyber%20Security%20101-212C42?style=flat-square&logo=tryhackme&logoColor=88CC14)](https://tryhackme.com/certificate/THM-XQPP9MY0U4)
 [![Email](https://img.shields.io/badge/Email-yassine.ezzahraoui02%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:yassine.ezzahraoui02@gmail.com)
