@@ -1,6 +1,6 @@
 <div align="center">
 
-# Yassine Ezzahraoui (`yuh44n`)
+# Yassine Ezzahraoui (`yuh44n` · CTF: `K1llJ0y`)
 
 **Cybersecurity Engineering Student · Offensive Security & CTF Enthusiast · Full-Stack Developer**
 
@@ -8,7 +8,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-yuh44n.github.io-22C55E?style=flat-square&logo=githubpages&logoColor=white)](https://yuh44n.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yassine-ezzahraoui-670852382/)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-Cyber%20Security%20101-212C42?style=flat-square&logo=tryhackme&logoColor=88CC14)](https://tryhackme.com/certificate/THM-XQPP9MY0U4)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-K1llJ0y-212C42?style=flat-square&logo=tryhackme&logoColor=88CC14)](https://tryhackme.com/p/K1llJ0y)
 [![Email](https://img.shields.io/badge/Email-yassine.ezzahraoui02%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:yassine.ezzahraoui02@gmail.com)
 
 </div>
@@ -46,7 +46,7 @@ I'm a Cybersecurity Engineering student at the **Private University of Marrakech
 
 ### Highlights
 
-**CTF Competitions** *(Teams `D4rkn355` & `NullSec`)*
+**CTF Competitions** *(`K1llJ0y` · Teams `D4rkn355` & `NullSec`)*
 - HTB Morocco Meetups — Summer CTF CUP
 - AISEC CTF 2026 *(CODE212, UCA Marrakech)*
 - GCDSTxJOBINTECH CTF 2026
