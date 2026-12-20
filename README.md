@@ -7,7 +7,7 @@
 📍 Marrakech, Morocco &nbsp;|&nbsp; Co-Founder & Competition Lead @ **0xESec Club (UPM)**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yassine-ezzahraoui-670852382/)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-169%20Rooms%20%7C%20114d%20Streak-212C42?style=flat-square&logo=tryhackme&logoColor=88CC14)](https://tryhackme.com/certificate/THM-XQPP9MY0U4)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-Cyber%20Security%20101-212C42?style=flat-square&logo=tryhackme&logoColor=88CC14)](https://tryhackme.com/certificate/THM-XQPP9MY0U4)
 [![Email](https://img.shields.io/badge/Email-yassine.ezzahraoui02%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:yassine.ezzahraoui02@gmail.com)
 
 </div>
@@ -21,7 +21,7 @@ I'm a Cybersecurity Engineering student at the **Private University of Marrakech
 - **Co-Founder & Competition Lead @ 0xESec Club** — organizing CTFs, inter-university meet-ups (`Cyber Security Meet`, `0x-Awakening`), and hands-on training across Web, Pwn, and Reverse Engineering.
 - **Reverse Engineering Instructor & CTF Author** — taught RE for the **ESECxGCD Bootcamp** and authored reverse engineering & misc challenges for **5t4f1t CTF**.
 - **Security Auditing (PFA Thesis)** — conducted an end-to-end penetration test of an internal multi-tenant web application (16 test scenarios, 6 confirmed vulnerabilities, 10 controls validated, remediation roadmap).
-- **TryHackMe** — completed the **Cyber Security 101** path ([`THM-XQPP9MY0U4`](https://tryhackme.com/certificate/THM-XQPP9MY0U4)), closing out 2026 with **169 rooms completed** and a **114-day streak**.
+- **TryHackMe** — completed the **Cyber Security 101** path ([`THM-XQPP9MY0U4`](https://tryhackme.com/certificate/THM-XQPP9MY0U4)).
 
 ---
 
