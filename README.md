@@ -18,10 +18,8 @@
 
 I'm a Cybersecurity Engineering student at the **Private University of Marrakech (UPM)** focused on **offensive security, reverse engineering, and building secure full-stack web applications**.
 
-- **Co-Founder & Competition Lead @ 0xESec Club** — organizing CTFs, inter-university meet-ups (`Cyber Security Meet`, `0x-Awakening`), and hands-on training across Web, Pwn, and Reverse Engineering.
+- **Co-Founder & Competition Lead @ 0xESec Club** — organizing CTFs, inter-university meet-ups, and hands-on training across Web, Pwn, and Reverse Engineering.
 - **Reverse Engineering Instructor & CTF Author** — taught RE for the **ESECxGCD Bootcamp** and authored reverse engineering & misc challenges for **5t4f1t CTF**.
-- **Security Auditing (PFA Thesis)** — conducted an end-to-end penetration test of an internal multi-tenant web application (16 test scenarios, 6 confirmed vulnerabilities, 10 controls validated, remediation roadmap).
-- **TryHackMe** — completed the **Cyber Security 101** path ([`THM-XQPP9MY0U4`](https://tryhackme.com/certificate/THM-XQPP9MY0U4)).
 
 ---
 
